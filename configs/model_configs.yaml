@@ -1,0 +1,46 @@
+# Model Configuration File
+# Format: {dataset}_{model_type}
+
+# UCIM Dataset
+ucim_tgn:
+  checkpoint_path: "/mnt/vstor/CSE_MSE_RXF131/cradle-members/mdle/mxl1171/CoDy/resources/models/ucim/tgn_best.pth"
+  n_nodes: 1899
+  n_feat: 172
+  edge_feat_dim: 172
+  time_dim: 100
+  n_layers: 2
+  num_neighbors: 20
+  memory_dim: 100
+  embedding_dim: 100
+
+ucim_tgat:
+  checkpoint_path: "/mnt/vstor/CSE_MSE_RXF131/cradle-members/mdle/mxl1171/CoDy/resources/models/ucim/tgat_best.pth"
+  n_nodes: 1899
+  n_feat: 172
+  edge_feat_dim: 172
+  time_dim: 100
+  n_layers: 2
+  num_neighbors: 20
+  att_head: 2
+
+# Wikipedia Dataset
+wikipedia_tgn:
+  checkpoint_path: "/mnt/vstor/CSE_MSE_RXF131/cradle-members/mdle/mxl1171/CoDy/resources/models/wikipedia/tgn_best.pth"
+  n_nodes: 9227
+  n_feat: 172
+  edge_feat_dim: 172
+  time_dim: 100
+  n_layers: 2
+  num_neighbors: 20
+  memory_dim: 100
+  embedding_dim: 100
+
+wikipedia_tgat:
+  checkpoint_path: "/mnt/vstor/CSE_MSE_RXF131/cradle-members/mdle/mxl1171/CoDy/resources/models/wikipedia/tgat_best.pth"
+  n_nodes: 9227
+  n_feat: 172
+  edge_feat_dim: 172
+  time_dim: 100
+  n_layers: 2
+  num_neighbors: 20
+  att_head: 2

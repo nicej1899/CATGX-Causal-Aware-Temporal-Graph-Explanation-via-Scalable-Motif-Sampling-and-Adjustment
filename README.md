@@ -1,6 +1,6 @@
 # CATGX: Causal-Aware Temporal Graph Explanation
 
-Implementation of "CATGX: Causal-Aware Temporal Graph Explanation via Scalable Motif Sampling and Adjustment".
+Implementation of "CATGX: Causal-Aware Temporal Graph Explanation via Scalable Motif Sampling and Adjustment" for KDD 2026.
 
 ## Project Structure
 
@@ -24,7 +24,7 @@ pip install -r requirements.txt
 ```
 
 2. **Download datasets:**
-The script will automatically download UCI-Messages (UCIM) and Wikipedia datasets.
+The script will automatically download UCI-Messages (UCIM) and UCI-Forum (UCIF) datasets.
 
 ## Usage
 
@@ -52,6 +52,14 @@ python run_catgx.py --dataset ucif --model_path checkpoints/tgn_ucif.pt --top_k 
 ## Datasets
 
 - **UCI-Messages (UCIM)**: User-to-user message interactions
-- **Wikipedia**: Bipartite user-forum interactions
+- **UCI-Forum (UCIF)**: Bipartite user-forum interactions
 
+## Citation
 
+```bibtex
+@inproceedings{catgx2026,
+  title={CATGX: Causal-Aware Temporal Graph Explanation via Scalable Motif Sampling and Adjustment},
+  booktitle={KDD},
+  year={2026}
+}
+```
